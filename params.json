@@ -71,7 +71,7 @@
     "users": []
   },
   "tutorialProject": true,
-  "tutorialId": "SAMPLE_TSHIRTS",
+  "tutorialId": "DKU_TSHIRTS",
   "settings": {
     "flowAnchorSourcesAndSinks": true,
     "flowDisplaySettings": {
@@ -241,7 +241,8 @@
       "chosenToolIds": []
     }
   },
-  "name": "Revenue prediction (Dataiku t-shirts)",
+  "name": "Dataiku TShirts for young-sang.lee",
+  "projectStatus": "Sandbox",
   "imgPattern": 1,
   "metrics": {
     "probes": [],
