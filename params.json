@@ -243,7 +243,6 @@
     }
   },
   "name": "Dataiku TShirts for young-sang.lee",
-  "projectStatus": "Sandbox",
   "imgPattern": 1,
   "metrics": {
     "probes": [],
@@ -306,7 +305,8 @@
     "sample",
     "gallery",
     "downloads",
-    "builtin"
+    "builtin",
+    "imported"
   ],
   "customFields": {},
   "checklists": {
